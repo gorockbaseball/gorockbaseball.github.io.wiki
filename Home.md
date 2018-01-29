@@ -1,1 +1,1 @@
-Welcome to the gorockbaseball.github.io wiki!
+Hello future RCHS baseball webmaster / developer! This documentation should serve as the end-all and be-all for anything related to the development and system behind this website.
