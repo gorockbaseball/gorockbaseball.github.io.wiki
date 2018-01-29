@@ -4,4 +4,6 @@ Ad GUIDs are formatted as follows: AD0000-01-29-2018
 Let me break this down for you:  
   
 * 'AD0000' is a sequential number that changes based on the position of the ad in relation to others. In this case, this is the first ad ever added to the system, and the one that follows it will go 'AD0001', then 'AD0002', and so on.  
-* The next section is the date of purchase. This isn't the date of activation, but rather the date the advertiser first contacted you to add the ad to the site. and is in MM-DD-YYYY format.
+* The next section is the date of purchase. This isn't the date of activation, but rather the date the advertiser first contacted you to add the ad to the site. and is in MM-DD-YYYY format.  
+  
+There are only two ad types, and that is a static GIF, and an animated GIF. All ads must be in a GIF format, and animations must not be longer than 15 seconds in length. File sizes must not go over 10MB. All ads must have two sizes, one for desktops, and one for mobiles. The desktop-sized ads are 750x100 pixels, whilst the mobile-sized ads are 300x75 pixels. Please warn advertisers two things: That they must provide their own images and that you are not responsible for making them one and that they need to leave at least a 5 pixel bleed margin on the outside of their ad's images to ensure that all content is visible.
