@@ -1,1 +1,0 @@
-Welcome to the documentation, future RCHS baseball webmaster! These documents should help you understand the framework of the website and the various frameworks that it utilizes.
