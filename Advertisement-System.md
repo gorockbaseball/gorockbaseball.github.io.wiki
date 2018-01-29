@@ -1,0 +1,7 @@
+Each ad, upon purchase, is given a unique ID and added to the advertisement Excel spreadsheet. This GUID is unique to the ad, not the advertiser. When the ad purchase is complete, you must e-mail the advertiser a 'receipt' of their purchase with their ad activation date, ad GUID, and the advertiser information they've sent you. For any requests of advertisement stats, you'll need their GUID. (Please note, advertisers have the option to disable and delete ads. If they choose to disable, they can always reactivate them. To 'disable' an ad, just remove it's GUID location from the ad pool list in ad/index.html', but don't delete the ad's folder and content. To delete an ad, you must both remove it from the ad pool, and delete it's content folder as well. Please warn advertisers that if they choose to do this, they cannot bring it back. Always make sure to update the spreadsheet as well, by either marking the "Status" column for the ad as "Off" for a disabled ad, or deleting the row entirely for a deletion.)
+
+Ad GUIDs are formatted as follows: AD0000-01-29-2018
+Let me break this down for you:
+
+* 'AD0000' is a sequential number that changes based on the position of the ad in relation to others. In this case, this is the first ad ever added to the system, and the one that follows it will go 'AD0001', then 'AD0002', and so on.  
+* The next section is the date of purchase. This isn't the date of activation, but rather the date the advertiser first contacted you to add the ad to the site. and is in MM-DD-YYYY format.
